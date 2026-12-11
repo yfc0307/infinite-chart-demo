@@ -1,0 +1,7 @@
+{
+  "checkpoint": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+  "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+  "epoch": 12,
+  "training_performed": true,
+  "deployment_gate_passed": true
+}

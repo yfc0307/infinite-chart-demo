@@ -1,0 +1,44 @@
+{
+  "package": "infinite-chart-demo",
+  "date": "2026-12-11",
+  "models": {
+    "chart": {
+      "path": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+      "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+      "bytes": 6855161,
+      "epoch": 12,
+      "original_dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4"
+    },
+    "music": {
+      "path": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+      "bytes": 8632321,
+      "epoch": 20,
+      "original_dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e"
+    }
+  },
+  "profile": {
+    "path": "data/tsfm_profile.json",
+    "sha256": "c285b63a672eb97e27478a4386f174e2b26b1c83a20f7ac91e31adf21d22f24d",
+    "original_sha256": "899abd2e8f285fb5d195f0bb3c97520c7f33c82e69342ebd42079aab40613135",
+    "changes": "Only source and descriptive metadata changed. All generation statistics are identical."
+  },
+  "runtime_source_sha256": {
+    "src/infinite_chart/__init__.py": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf",
+    "src/infinite_chart/core.py": "47ee75c50310350db1022bf30bcf76b2c082c6841156ed3be5a44cf735c7b4c5",
+    "src/infinite_chart/music.py": "0ec7396304b646f31d94d4fe58c2af6692c5986b6eabbb953faca6e80fb8bbaa",
+    "src/infinite_chart/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "src/infinite_chart/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "src/infinite_chart/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "src/infinite_chart/learned.py": "0f1d90ec83ec9e34980904a33087ac44556ae20440e73e32c39bd71e9c0ba250",
+    "src/infinite_chart/learned_music.py": "0b5277593b168135c2d6b27f88a04be6f14fecc512475f32c961bc31880ff70c",
+    "src/infinite_chart/server.py": "050fe3a92da9f2932af060febf79d963c8c1de0738acfcf4899608a240d055f8",
+    "web/index.html": "a535d0034c2a97249b1bd356329dec56015d6cf8758487f88c1e39a95e8e72f6",
+    "web/style.css": "e5fefd2ece5c2e43c7ae238cb26c372805e6258a18331e0deb330bf2ac50a7ed",
+    "web/app.js": "9c2076d127be69e2fb1a749e8bae684a86a595973e04e5707f5368caf65c1b5a",
+    "web/judgement.js": "3d85e0041ee1f0a9e0f8acd17f6ad8809d79e85d7a4ac716ee7514ec16ff72a4",
+    "web/play-feedback.js": "2841b8f6fb2a3ba4eaa5fa392b32e0db5cae05c28c73ac3a656c9937c90ca7f8"
+  },
+  "trained_again_for_packaging": false,
+  "planned_research_repository": "https://github.com/yfc0307/infinite-chart-research"
+}
