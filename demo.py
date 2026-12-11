@@ -16,6 +16,8 @@ def main():
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--check", action="store_true", help="Check weights and a short generated stream, then exit")
+    parser.add_argument("--arrangement-policy", choices=("phrase_guided", "phrase_guided_v1", "model_only"), default="phrase_guided",
+                        help="Use phrase-guided music or the original model-only decoding")
     args = parser.parse_args()
     if not 1 <= args.port <= 65535:
         parser.error("port must be between 1 and 65535")
@@ -29,7 +31,7 @@ def main():
         if not (ROOT / f"artifacts/{kind}_training/active_model.json").is_file():
             raise SystemExit(f"The packaged {kind} model is missing. Extract the complete repository again.")
     chart_factory = resolve_generator_factory()
-    music_factory = resolve_arranger_factory()
+    music_factory = resolve_arranger_factory(arrangement_policy=args.arrangement_policy)
     profile = load_profile()
     if args.check:
         config = Config(seed=114514, bpm=180, difficulty=5)
@@ -43,6 +45,7 @@ def main():
         print(json.dumps({"status": "passed", "config": asdict(config), "bars": len(bars),
                           "chart_checkpoint_sha256": chart.provenance["checkpoint_sha256"],
                           "music_checkpoint_sha256": music.provenance["checkpoint_sha256"],
+                          "arrangement_policy": music.provenance.get("arrangement_policy", "model_only"),
                           "chart_audit": chart_report, "symbolic_alignment": alignment}, indent=2))
         return
     try:

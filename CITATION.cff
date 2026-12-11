@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using the Infinite-Chart demo."
+title: "Infinite-Chart Demo"
+type: software
+authors:
+  - given-names: "Yufan"
+    family-names: "Chen"
+    affiliation: "University of Glasgow"
+    email: "3225531c@student.gla.ac.uk"
+version: "0.1.0"
+date-released: "2026-12-11"
+license: MIT

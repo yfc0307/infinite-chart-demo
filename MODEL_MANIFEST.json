@@ -25,20 +25,69 @@
   },
   "runtime_source_sha256": {
     "src/infinite_chart/__init__.py": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf",
-    "src/infinite_chart/core.py": "47ee75c50310350db1022bf30bcf76b2c082c6841156ed3be5a44cf735c7b4c5",
+    "src/infinite_chart/core.py": "6e6e8d14b144bf5ba6f98a0ae6ef0eeeea3b40600b07e4fd0563a1c795ba9a34",
     "src/infinite_chart/music.py": "0ec7396304b646f31d94d4fe58c2af6692c5986b6eabbb953faca6e80fb8bbaa",
     "src/infinite_chart/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
     "src/infinite_chart/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
     "src/infinite_chart/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
     "src/infinite_chart/learned.py": "0f1d90ec83ec9e34980904a33087ac44556ae20440e73e32c39bd71e9c0ba250",
-    "src/infinite_chart/learned_music.py": "0b5277593b168135c2d6b27f88a04be6f14fecc512475f32c961bc31880ff70c",
-    "src/infinite_chart/server.py": "050fe3a92da9f2932af060febf79d963c8c1de0738acfcf4899608a240d055f8",
-    "web/index.html": "a535d0034c2a97249b1bd356329dec56015d6cf8758487f88c1e39a95e8e72f6",
-    "web/style.css": "e5fefd2ece5c2e43c7ae238cb26c372805e6258a18331e0deb330bf2ac50a7ed",
-    "web/app.js": "9c2076d127be69e2fb1a749e8bae684a86a595973e04e5707f5368caf65c1b5a",
+    "src/infinite_chart/learned_music.py": "c5c006a3a7669f81352e74d451f8821e7022e1133f3ce3b4f20ad8b2c51cf01d",
+    "src/infinite_chart/server.py": "57f5f428bbdc7c3e163bbb47101164d27b572f5a277880358fe2429dc77f72b0",
+    "web/index.html": "27a67198a0265373dcc79357983b10deb5c98d0a7f069d04dc080c85ec16975e",
+    "web/style.css": "ad4441df7d373f39f53a10f48ee4433672d4167d72b9c4b1a48b1daae537b5fc",
+    "web/app.js": "a9dc10ffe974e36300cd74712c55a20d7a140f26fbbce02d777072967a7be353",
     "web/judgement.js": "3d85e0041ee1f0a9e0f8acd17f6ad8809d79e85d7a4ac716ee7514ec16ff72a4",
-    "web/play-feedback.js": "2841b8f6fb2a3ba4eaa5fa392b32e0db5cae05c28c73ac3a656c9937c90ca7f8"
+    "web/play-feedback.js": "2841b8f6fb2a3ba4eaa5fa392b32e0db5cae05c28c73ac3a656c9937c90ca7f8",
+    "src/infinite_chart/arrangement_policy.py": "dfd4ab2c31c73453de085b6d6b3ceec123f3bbf9a4c0108d63038b1a2192f33a",
+    "src/infinite_chart/music_styles.py": "9944b8f373b5219f085b92aa74d51e46ae749bc9f865e4f2289b95d0b6e3fc97",
+    "src/infinite_chart/drum_patterns.py": "b2d0d302d9237f5bf043c4eff7b3ac4a430a1addcbbfa27e4a8c91cd2641addc",
+    "src/infinite_chart/drum_synthesis.py": "88d33a027a2385ce002d3f88ea47cf75a1b0af090a5d8a1066b5fbe3f7473a70",
+    "web/drum-synth.js": "6ef2a0be2f1e6a811c917050d9a027cadfd111c47bdc5d47f8c5f7a67faf13f5"
   },
   "trained_again_for_packaging": false,
-  "planned_research_repository": "https://github.com/yfc0307/infinite-chart-research"
+  "planned_research_repository": "https://github.com/yfc0307/infinite-chart-research",
+  "arrangement_policy": {
+    "interactive_player_default": "phrase_guided",
+    "version": "phrase_guided_v2",
+    "weights_retrained": false,
+    "alternative": "model_only",
+    "historical_results_policy": "model_only",
+    "validation_report": {
+      "repository": "infinite-chart-research",
+      "path": "experiments/drum_style_validation.json",
+      "sha256": "a1edf13d7ad491841fec7b67cf111a89070ff06698b2a277732c15547618e53f"
+    },
+    "previous_validation_report": {
+      "repository": "infinite-chart-research",
+      "path": "experiments/arrangement_policy_validation.json",
+      "sha256": "de61560867a0d976ca6b4078a778cc0a41750c7afada26e90cbb64e146016dfe",
+      "paired_previews_section": "paired_previews"
+    },
+    "alternatives": [
+      "phrase_guided_v1",
+      "model_only"
+    ]
+  },
+  "music_style_update": {
+    "version": "loop_music_style_v1",
+    "styles": [
+      "edm",
+      "lofi",
+      "metal",
+      "house",
+      "techno",
+      "drum_bass",
+      "trap",
+      "acoustic_rock",
+      "jazz_brushes"
+    ],
+    "default": "auto",
+    "section_development": [
+      "intro",
+      "buildup",
+      "chorus",
+      "outro"
+    ],
+    "checkpoint_weights_changed": false
+  }
 }
