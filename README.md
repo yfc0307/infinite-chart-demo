@@ -1,6 +1,6 @@
 # Infinite-Chart Demo
 
-A continuous four-key rhythm game that generates charts and music as it plays. The two trained models are included and run on the CPU.
+A local four-key rhythm game that generates charts and music as it plays. The two trained models are included and run on the CPU.
 
 ## Play
 
@@ -40,11 +40,11 @@ Tap and hold-release windows are ±45 ms Perfect, ±90 ms Great and ±150 ms Goo
 
 ## Research
 
-Training code, experiment logs, results and reproduction instructions belong in the companion [Infinite-Chart Research repository](https://github.com/yfc0307/infinite-chart-research). This is the planned companion URL and will become available when that repository is published.
+The companion Infinite-Chart Research package contains training code, experiment logs, results and reproduction instructions.
 
 The included models generate symbolic musical events. A browser synthesizer produces the sound. Original ranked charts and recordings are not included.
 
-Music uses recurring phrases, a chord plan and section-based drums around the frozen model. Chart timing stays fixed. Use `python demo.py --arrangement-policy phrase_guided_v1` for the earlier phrase policy or `python demo.py --arrangement-policy model_only` for the original decoding.
+Music uses recurring phrases, a chord plan and section-based drums around the frozen model. Chart timing stays fixed. Use `python demo.py --arrangement-policy phrase_guided_v1` for that phrase policy or `python demo.py --arrangement-policy model_only` for scale-constrained model sampling.
 
 ## Troubleshooting
 
